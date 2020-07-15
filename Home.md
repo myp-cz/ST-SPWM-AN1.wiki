@@ -16,7 +16,8 @@ todo
 ## Zvolené komponenty
 
 * MCU pro řízení měniče (s vhodnými vnitřními perifériemi) 
-** https://cz.farnell.com/stmicroelectronics/stm32g441rbt6/mcu-32bit-170mhz-lqfp-64/dp/3132415
+** https://cz.farnell.com/stmicroelectronics/stm32g474ret6/mcu-32bit-170mhz-lqfp-64/dp/3132418?st=stm32g4
+** protože 5xspecADC 3xspecPWM
 
 * další komponenty řídící desky
 ** todo
