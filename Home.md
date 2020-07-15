@@ -22,21 +22,21 @@ todo
 ** todo
 
 * komunikace (řídící deska dovnitř/ven)
-** sériová linka, volitelné osazení modulu SDS-STSW který udělá web frontend, MQTT, SNMP atd.
-** http://wiki.merenienergie.cz/index.php/SDSMODUL_STSW
-** http://wiki.merenienergie.cz/index.php/SDSMODUL_STSW_rev3
+* * sériová linka, volitelné osazení modulu SDS-STSW který udělá web frontend, MQTT, SNMP atd.
+* * http://wiki.merenienergie.cz/index.php/SDSMODUL_STSW
+* * http://wiki.merenienergie.cz/index.php/SDSMODUL_STSW_rev3
 
 # Výrobní podklady
 
 * Řídící deska
-** bude k dispozici ve formátu zdrojových souborů Eagle 5.60 tady na repozitáři 
-** firmware pro Eclipse CDT / gcc launchpad 9.3.1, také tady na repozitáři
+* * bude k dispozici ve formátu zdrojových souborů Eagle 5.60 tady na repozitáři 
+* * firmware pro Eclipse CDT / gcc launchpad 9.3.1, také tady na repozitáři
 
 # licence
 
 Creative Commons.
 
-**Výroba za úplatu nebo za účelem zisku je ZAKÁZÁNA ** _(s vyjímkou původních autorů)_.
+* *Výroba za úplatu nebo za účelem zisku je ZAKÁZÁNA ** _(s vyjímkou původních autorů)_.
 
 Tento projekt je OPEN SOURCE - proto je logické že NEDÁVÁME souhlas s komerčním využitím toho co komunitě zdarma poskytujeme.
 
