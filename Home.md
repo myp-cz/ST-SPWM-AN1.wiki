@@ -17,19 +17,19 @@ Realizace SPWM budiče, 4 výstupní kanály.
 ## Zvolené komponenty
 
 * MCU pro řízení měniče (s vhodnými vnitřními perifériemi) 
-* * STM32G441
+* * STM32G474CE
 
 protože
 
 five fast 12-bit ADCs (5 Msps), seven comparators, six operational amplifiers, seven DAC channels (3 external and 4 internal), an internal voltage reference buffer, a low-power RTC, two general-purpose 32-bit timers, three 16-bit PWM timers dedicated to motor control, seven general-purpose 16-bit timers, and one 16-bit low-power timer, and high resolution timer with 184 ps resolution.
 
 * další komponenty řídící desky
-* * lokální zdroj
-* * reference
-* * budiče
+* * lokální zdroj 3V3 pro MCU a IR
+* * reference ADC pro MCU
+* * budiče IR pro FET H-můstek
 * * LED 
-* * rozhraní pro teplotní čidla (např. KTY81 - todo) 
-* * měření / řízení 4-wire FAN ? nebo 2-wire FAN ?
+* * rozhraní pro teplotní čidla (např. KTY81) 
+* * PWM posílený výstup (FET) pro řízení FAN
 
 * komunikace (řídící deska dovnitř/ven)
 * * sériová linka, volitelné osazení modulu SDS-STSW který udělá web frontend, MQTT, SNMP atd.
